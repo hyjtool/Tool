@@ -2,7 +2,7 @@
 set -euo pipefail
 
 echo "=========================================="
-echo "                                         Xray Installer                                               "
+echo "             Xray Installer               "
 echo "=========================================="
 
 read -r -p "1. 请输入监听端口 (默认 443): " port
