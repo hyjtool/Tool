@@ -15,8 +15,7 @@ read -r -p "6. 请输入证书路径 (默认 /etc/ssl/xray/cert.crt): " cert_fil
 read -r -p "7. 请输入私钥路径 (默认 /etc/ssl/xray/key.key): " key_file
 
 port=${port:-443}
-uuid=${uuid:-ddce2e1e-2f85-4023-a7cb-d0972c388a87}
-reality_dest=${reality_dest:-abc.cc}
+reality_dest=${reality_dest:-example.com}
 cert_file=${cert_file:-/etc/ssl/xray/cert.crt}
 key_file=${key_file:-/etc/ssl/xray/key.key}
 
